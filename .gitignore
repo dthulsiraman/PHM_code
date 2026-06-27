@@ -1,0 +1,8 @@
+node_modules/
+data/
+storage/
+logs/
+client/build/
+client/node_modules/
+*.db
+.env
